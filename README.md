@@ -9,6 +9,6 @@ into ai/ml and building saas products.
 
 **projects**
 
-↳ [embercast](https://github.com/aarib-sami/embercast) — predicts next-day fire hotspots across canada<br />
-↳ [furnish.ai](https://furnish-ai.com) — furnishes empty room photos for real estate photographers<br />
-↳ [policy compass](https://github.com/aarib-sami/policy-compass) — company policy search with sourced answers
+↳ [embercast](https://github.com/aarib-sami/embercast) - predicts next-day fire hotspots across canada<br />
+↳ [furnish.ai](https://furnish-ai.com) - furnishes empty room photos for real estate photographers<br />
+↳ [policy compass](https://github.com/aarib-sami/policy-compass) - company policy search with sourced answers
